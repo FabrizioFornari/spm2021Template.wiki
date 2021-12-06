@@ -4,13 +4,14 @@ The Scrum Framework deals with the fact that the requirements are likely to chan
 
 Scrum is:
 
-Lightweight
-Simple to understand
-Difficult to master
+* Lightweight
+* Simple to understand
+* Difficult to master
+
 Benefits:
 
-Better Quality Products
-Reduced time to market
-Increase Return on Investment
-Higher Team Morale
-Enhance Team Collaboration
+* Better Quality Products
+* Reduced time to market
+* Increase Return on Investment
+* Higher Team Morale
+* Enhance Team Collaboration
